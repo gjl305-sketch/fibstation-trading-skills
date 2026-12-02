@@ -1,0 +1,30 @@
+# Hermes config.yaml — mcp_servers block to add
+# Insert between `toolsets:` and `agent:` blocks via Python:
+#
+#   lines = open(r'C:\Users\germi\AppData\Local\hermes\config.yaml').readlines()
+#   idx = next(i for i, l in enumerate(lines) if l.startswith('agent:'))
+#   lines.insert(idx, this_yaml_block)
+#   open(..., 'w').writelines(lines)
+#
+# Then RESTART the gateway. Tools appear with `mcp_<name>_*` prefix.
+
+mcp_servers:
+  # Pathfinder — self-hosted knowledge server (HTTP)
+  pathfinder:
+    url: "http://127.0.0.1:3001/mcp"
+    timeout: 60
+    connect_timeout: 30
+
+  # Ruflo — agent orchestration MCP (stdio, via npx)
+  ruflo:
+    command: "npx"
+    args: ["-y", "ruflo@latest", "mcp", "start"]
+    timeout: 180
+    connect_timeout: 120
+
+  # Example: stdio MCP (replace with your own server)
+  # my-server:
+  #   command: "uvx"
+  #   args: ["mcp-server-foo"]
+  #   env:
+  #     SOME_API_KEY: "value"

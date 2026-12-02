@@ -1,0 +1,3 @@
+# Trade Outcome Tracker Fix
+
+## Issue: The `trade-outcome-tracker.py` script fails due to a type mismatch in `load_scanner_log`. The function returns a list from the JSON array, but the caller expects a dict. Fix by converting the list to a date-scanner dictionary or adjusting the caller. Example fix provided. After fix, run the script manually to verify it works without error, then check cron job status for "ok".

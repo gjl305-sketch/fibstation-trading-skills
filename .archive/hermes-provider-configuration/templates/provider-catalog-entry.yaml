@@ -1,0 +1,16 @@
+# Provider Catalog Entry Template
+# Copy this template and customize for your provider
+# Add under model_catalog.providers in config.yaml
+
+<provider-id>:
+  name: "<Display Name>"
+  base_url: "http://localhost:<PORT>/v1"
+  api_key: "<actual-api-key>"          # OR: api_key_env: "ENV_VAR_NAME"
+  models:
+    - "auto"
+    - "auto/coding"
+    - "auto/fast"
+    - "auto/cheap"
+    - "auto/offline"
+    - "auto/smart"
+  description: "<One-line description for picker>"

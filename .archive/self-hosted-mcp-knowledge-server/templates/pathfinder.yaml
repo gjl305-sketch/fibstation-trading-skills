@@ -1,0 +1,96 @@
+# Pathfinder config — local knowledge server for Hermes agent
+# Indexes: any local repos, Hermes skills, Hermes memory files
+# Zero API key, PGlite local DB, transformers.js local embeddings
+#
+# Usage: copy to your project dir, edit `sources:` paths + `tools:` names
+
+server:
+  name: hermes-knowledge
+  version: "1.0.0"
+  trust_proxy: false
+
+sources:
+  # Example: index a project repo
+  - name: my-project
+    type: markdown
+    path: C:/Users/germi/OneDrive/Desktop/your-project
+    file_patterns: ["**/*.md", "**/*.mdx", "**/*.ts", "**/*.tsx", "**/*.py"]
+    chunk:
+      target_tokens: 800
+      overlap_tokens: 80
+
+  # Hermes skills (canonical agent knowledge)
+  - name: hermes-skills
+    type: markdown
+    path: C:/Users/germi/AppData/Local/hermes/skills
+    file_patterns: ["**/SKILL.md", "**/*.md"]
+    chunk:
+      target_tokens: 600
+      overlap_tokens: 60
+
+  # Hermes memory + identity files
+  - name: hermes-memory
+    type: markdown
+    path: C:/Users/germi/AppData/Local/hermes
+    file_patterns: ["**/SOUL.md", "**/MEMORY.md", "**/USER.md",
+                    "**/context-notes.md", "**/shared-notes.md"]
+    chunk:
+      target_tokens: 600
+      overlap_tokens: 60
+
+tools:
+  - name: search-my-project
+    type: search
+    description: "Semantic + keyword search over my-project docs and code."
+    source: my-project
+    default_limit: 5
+    max_limit: 20
+    result_format: raw
+    search_mode: hybrid
+
+  - name: search-skills
+    type: search
+    description: "Search Hermes skills knowledge base."
+    source: hermes-skills
+    default_limit: 5
+    max_limit: 20
+    result_format: raw
+    search_mode: hybrid
+
+  - name: search-memory
+    type: search
+    description: "Search Hermes memory files (SOUL, USER, MEMORY, context, shared notes)."
+    source: hermes-memory
+    default_limit: 5
+    max_limit: 20
+    result_format: raw
+    search_mode: hybrid
+
+  - name: explore-my-project
+    type: bash
+    description: "Browse my-project files with bash (find, grep, ls)."
+    sources: [my-project]
+    bash:
+      session_state: true
+      grep_strategy: hybrid
+      virtual_files: true
+
+  - name: explore-skills
+    type: bash
+    description: "Browse Hermes skill files with bash."
+    sources: [hermes-skills]
+    bash:
+      session_state: true
+      grep_strategy: hybrid
+      virtual_files: true
+
+# Local embeddings — zero API key, CPU only
+embedding:
+  provider: local
+  model: Xenova/all-MiniLM-L6-v2
+  dimensions: 384
+
+indexing:
+  auto_reindex: true
+  reindex_hour_utc: 3
+  stale_threshold_hours: 24

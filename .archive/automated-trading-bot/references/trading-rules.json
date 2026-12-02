@@ -1,0 +1,53 @@
+{
+  "name": "Momentum Scalping Bot",
+  "version": "1.0.0",
+  "account": "paper",
+  
+  "position_sizing": {
+    "max_position_pct": 10,
+    "max_positions": 5,
+    "max_daily_trades": 8,
+    "max_daily_loss_pct": 3
+  },
+  
+  "entry_rules": {
+    "small_cap": {
+      "price_min": 2,
+      "price_max": 20,
+      "gap_pct_min": 5,
+      "volume_min": 500000,
+      "mcap_max": 500000000
+    },
+    "penny_stock": {
+      "price_min": 0.10,
+      "price_max": 5,
+      "gap_pct_min": 15,
+      "volume_min": 50000,
+      "mcap_max": 100000000
+    },
+    "conditions": [
+      "Must have clear breakout level",
+      "Stop loss calculated BEFORE entry",
+      "No entry during lunch (11:30AM-1:30PM ET)",
+      "No entry in last 15 min before close"
+    ]
+  },
+  
+  "exit_rules": {
+    "stop_loss_pct": -5,
+    "profit_targets": [10, 20, 30],
+    "scale_out_pcts": [50, 30, 20],
+    "time_stop_minutes": 15,
+    "volume_dryup_threshold": 0.5,
+    "force_close_before_close_minutes": 15
+  },
+  
+  "session_windows": {
+    "premarket_scan": "3:30AM-8:00AM ET",
+    "premarket_entry": "8:00AM-9:30AM ET",
+    "peak_momentum": "9:30AM-11:00AM ET",
+    "lunch_avoid": "11:30AM-1:30PM ET",
+    "afternoon": "2:00PM-4:00PM ET",
+    "extended": "4:00PM-8:00PM ET"
+  }
+}

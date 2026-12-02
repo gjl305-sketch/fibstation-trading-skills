@@ -1,0 +1,2506 @@
+{
+  "version": 1,
+  "installed": {
+    "baoyu-article-illustrator": {
+      "source": "official",
+      "identifier": "official/creative\\baoyu-article-illustrator",
+      "trust_level": "builtin",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:d21a746fc58bef98",
+      "install_path": "creative/baoyu-article-illustrator",
+      "files": [
+        "PORT_NOTES.md",
+        "SKILL.md",
+        "prompts\\system.md",
+        "references\\prompt-construction.md",
+        "references\\style-presets.md",
+        "references\\styles.md",
+        "references\\usage.md",
+        "references\\workflow.md",
+        "references\\palettes\\macaron.md",
+        "references\\palettes\\mono-ink.md",
+        "references\\palettes\\neon.md",
+        "references\\palettes\\warm.md",
+        "references\\styles\\blueprint.md",
+        "references\\styles\\chalkboard.md",
+        "references\\styles\\editorial.md",
+        "references\\styles\\elegant.md",
+        "references\\styles\\fantasy-animation.md",
+        "references\\styles\\flat-doodle.md",
+        "references\\styles\\flat.md",
+        "references\\styles\\ink-notes.md",
+        "references\\styles\\intuition-machine.md",
+        "references\\styles\\minimal.md",
+        "references\\styles\\nature.md",
+        "references\\styles\\notion.md",
+        "references\\styles\\pixel-art.md",
+        "references\\styles\\playful.md",
+        "references\\styles\\retro.md",
+        "references\\styles\\scientific.md",
+        "references\\styles\\screen-print.md",
+        "references\\styles\\sketch-notes.md",
+        "references\\styles\\sketch.md",
+        "references\\styles\\vector-illustration.md",
+        "references\\styles\\vintage.md",
+        "references\\styles\\warm.md",
+        "references\\styles\\watercolor.md"
+      ],
+      "metadata": {},
+      "scan_provenance": {
+        "source": "official",
+        "source_url": "official/creative\\baoyu-article-illustrator",
+        "bundle_hash": "sha256:d21a746fc58bef9864d4a768f6e2cf6365613d25a456ae4aecacc14a797a4a7d",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "safe",
+        "trust_level": "builtin",
+        "findings": [],
+        "rules": [],
+        "scanned_at": "2026-07-17T00:27:17.573244+00:00",
+        "summary": "baoyu-article-illustrator: clean scan, no threats detected",
+        "fresh": false
+      },
+      "installed_at": "2026-08-04T21:05:35.530692+00:00",
+      "updated_at": "2026-08-04T21:05:35.530692+00:00"
+    },
+    "baoyu-comic": {
+      "source": "official",
+      "identifier": "official/creative\\baoyu-comic",
+      "trust_level": "builtin",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:ecc5a5747fa66c07",
+      "install_path": "creative/baoyu-comic",
+      "files": [
+        "PORT_NOTES.md",
+        "SKILL.md",
+        "references\\analysis-framework.md",
+        "references\\auto-selection.md",
+        "references\\base-prompt.md",
+        "references\\character-template.md",
+        "references\\ohmsha-guide.md",
+        "references\\partial-workflows.md",
+        "references\\storyboard-template.md",
+        "references\\workflow.md",
+        "references\\art-styles\\chalk.md",
+        "references\\art-styles\\ink-brush.md",
+        "references\\art-styles\\ligne-claire.md",
+        "references\\art-styles\\manga.md",
+        "references\\art-styles\\minimalist.md",
+        "references\\art-styles\\realistic.md",
+        "references\\layouts\\cinematic.md",
+        "references\\layouts\\dense.md",
+        "references\\layouts\\four-panel.md",
+        "references\\layouts\\mixed.md",
+        "references\\layouts\\splash.md",
+        "references\\layouts\\standard.md",
+        "references\\layouts\\webtoon.md",
+        "references\\presets\\concept-story.md",
+        "references\\presets\\four-panel.md",
+        "references\\presets\\ohmsha.md",
+        "references\\presets\\shoujo.md",
+        "references\\presets\\wuxia.md",
+        "references\\tones\\action.md",
+        "references\\tones\\dramatic.md",
+        "references\\tones\\energetic.md",
+        "references\\tones\\neutral.md",
+        "references\\tones\\romantic.md",
+        "references\\tones\\vintage.md",
+        "references\\tones\\warm.md"
+      ],
+      "metadata": {},
+      "scan_provenance": {
+        "source": "official",
+        "source_url": "official/creative\\baoyu-comic",
+        "bundle_hash": "sha256:ecc5a5747fa66c07169148c26c60606c7b96385c0a8a04e61dd14794a88adc4e",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "safe",
+        "trust_level": "builtin",
+        "findings": [],
+        "rules": [],
+        "scanned_at": "2026-07-17T00:27:20.565144+00:00",
+        "summary": "baoyu-comic: clean scan, no threats detected",
+        "fresh": false
+      },
+      "installed_at": "2026-08-04T21:05:37.482934+00:00",
+      "updated_at": "2026-08-04T21:05:37.482934+00:00"
+    },
+    "creative-ideation": {
+      "source": "official",
+      "identifier": "official/creative\\creative-ideation",
+      "trust_level": "builtin",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:b1001a4215a03ea6",
+      "install_path": "creative/creative-ideation",
+      "files": [
+        "SKILL.md",
+        "references\\anti-slop.md",
+        "references\\exercises.md",
+        "references\\full-prompt-library.md",
+        "references\\heuristics.md",
+        "references\\method-catalog.md",
+        "references\\methods\\affinity-diagrams.md",
+        "references\\methods\\analogy-and-blending.md",
+        "references\\methods\\biomimicry.md",
+        "references\\methods\\chance-and-remix.md",
+        "references\\methods\\compression-progress.md",
+        "references\\methods\\creative-discipline.md",
+        "references\\methods\\defamiliarization.md",
+        "references\\methods\\derive-and-mapping.md",
+        "references\\methods\\first-principles.md",
+        "references\\methods\\jobs-to-be-done.md",
+        "references\\methods\\lateral-provocations.md",
+        "references\\methods\\leverage-points.md",
+        "references\\methods\\oblique-strategies.md",
+        "references\\methods\\oulipo.md",
+        "references\\methods\\pataphysics.md",
+        "references\\methods\\pattern-languages.md",
+        "references\\methods\\polya.md",
+        "references\\methods\\premortem-and-inversion.md",
+        "references\\methods\\scamper.md",
+        "references\\methods\\story-skeletons.md",
+        "references\\methods\\triz-principles.md",
+        "references\\methods\\volume-generation.md"
+      ],
+      "metadata": {},
+      "scan_provenance": {
+        "source": "official",
+        "source_url": "official/creative\\creative-ideation",
+        "bundle_hash": "sha256:b1001a4215a03ea6393800cf081e26f89c03c0d2144af996cd5582de7721fd91",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "safe",
+        "trust_level": "builtin",
+        "findings": [],
+        "rules": [],
+        "scanned_at": "2026-07-17T00:27:23.374646+00:00",
+        "summary": "creative-ideation: clean scan, no threats detected",
+        "fresh": false
+      },
+      "installed_at": "2026-08-04T21:05:39.379851+00:00",
+      "updated_at": "2026-08-04T21:05:39.379851+00:00"
+    },
+    "pixel-art": {
+      "source": "official",
+      "identifier": "official/creative\\pixel-art",
+      "trust_level": "builtin",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:b6c1a3d7943c157f",
+      "install_path": "creative/pixel-art",
+      "files": [
+        "ATTRIBUTION.md",
+        "SKILL.md",
+        "references\\palettes.md",
+        "scripts\\palettes.py",
+        "scripts\\pixel_art.py",
+        "scripts\\pixel_art_video.py",
+        "scripts\\__init__.py"
+      ],
+      "metadata": {},
+      "scan_provenance": {
+        "source": "official",
+        "source_url": "official/creative\\pixel-art",
+        "bundle_hash": "sha256:b6c1a3d7943c157f741665aa31c409ad44b4a86b2c89328aa33c06408d9a44df",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "safe",
+        "trust_level": "builtin",
+        "findings": [
+          {
+            "pattern_id": "python_subprocess",
+            "severity": "medium",
+            "category": "execution",
+            "file": "ATTRIBUTION.md",
+            "line": 31,
+            "match": "- `ffmpeg` invocation switched from `os.system` to `subprocess.run(check=True)`",
+            "description": "Python subprocess execution"
+          },
+          {
+            "pattern_id": "unpinned_pip_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 191,
+            "match": "- Pillow (`pip install Pillow`)",
+            "description": "pip install without version pinning"
+          },
+          {
+            "pattern_id": "python_subprocess",
+            "severity": "medium",
+            "category": "execution",
+            "file": "scripts\\pixel_art_video.py",
+            "line": 297,
+            "match": "subprocess.run(",
+            "description": "Python subprocess execution"
+          },
+          {
+            "pattern_id": "python_subprocess",
+            "severity": "medium",
+            "category": "execution",
+            "file": "scripts\\pixel_art_video.py",
+            "line": 309,
+            "match": "subprocess.run(",
+            "description": "Python subprocess execution"
+          }
+        ],
+        "rules": [
+          "python_subprocess",
+          "unpinned_pip_install"
+        ],
+        "scanned_at": "2026-07-17T00:27:25.261914+00:00",
+        "summary": "pixel-art: safe — 4 finding(s) in execution, supply_chain",
+        "fresh": false
+      },
+      "installed_at": "2026-08-04T21:05:41.076975+00:00",
+      "updated_at": "2026-08-04T21:05:41.076975+00:00"
+    },
+    "minecraft-modpack-server": {
+      "source": "official",
+      "identifier": "official/gaming\\minecraft-modpack-server",
+      "trust_level": "builtin",
+      "scan_verdict": "caution",
+      "content_hash": "sha256:b10f2b1258e9012b",
+      "install_path": "gaming/minecraft-modpack-server",
+      "files": [
+        "SKILL.md"
+      ],
+      "metadata": {},
+      "scan_provenance": {
+        "source": "official",
+        "source_url": "official/gaming\\minecraft-modpack-server",
+        "bundle_hash": "sha256:b10f2b1258e9012b35022f5761bc95704bec6db6e6c247a73ab1e2a1d1ebd1a0",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "caution",
+        "trust_level": "builtin",
+        "findings": [
+          {
+            "pattern_id": "persistence_cron",
+            "severity": "medium",
+            "category": "persistence",
+            "file": "SKILL.md",
+            "line": 170,
+            "match": "(crontab -l 2>/dev/null | grep -v \"minecraft/backup.sh\"; echo \"0 * * * * $HOME/minecraft-server/backup.sh >> $HOME/mi...",
+            "description": "modifies cron jobs"
+          },
+          {
+            "pattern_id": "unicode_escape_chain",
+            "severity": "medium",
+            "category": "obfuscation",
+            "file": "SKILL.md",
+            "line": 68,
+            "match": "motd=\\u00a7b\\u00a7lServer Name \\u00a7r\\u00a78| \\u00a7aModpack Name",
+            "description": "chain of unicode escapes (possible obfuscation)"
+          },
+          {
+            "pattern_id": "sudo_usage",
+            "severity": "high",
+            "category": "privilege_escalation",
+            "file": "SKILL.md",
+            "line": 45,
+            "match": "- Minecraft 1.21+ → Java 21: `sudo apt install openjdk-21-jre-headless`",
+            "description": "uses sudo (privilege escalation)"
+          },
+          {
+            "pattern_id": "sudo_usage",
+            "severity": "high",
+            "category": "privilege_escalation",
+            "file": "SKILL.md",
+            "line": 46,
+            "match": "- Minecraft 1.18-1.20 → Java 17: `sudo apt install openjdk-17-jre-headless`",
+            "description": "uses sudo (privilege escalation)"
+          },
+          {
+            "pattern_id": "sudo_usage",
+            "severity": "high",
+            "category": "privilege_escalation",
+            "file": "SKILL.md",
+            "line": 47,
+            "match": "- Minecraft 1.16 and below → Java 8: `sudo apt install openjdk-8-jre-headless`",
+            "description": "uses sudo (privilege escalation)"
+          },
+          {
+            "pattern_id": "sudo_usage",
+            "severity": "high",
+            "category": "privilege_escalation",
+            "file": "SKILL.md",
+            "line": 125,
+            "match": "sudo ufw allow 25565/tcp comment \"Minecraft Server\"",
+            "description": "uses sudo (privilege escalation)"
+          },
+          {
+            "pattern_id": "sudo_usage",
+            "severity": "high",
+            "category": "privilege_escalation",
+            "file": "SKILL.md",
+            "line": 127,
+            "match": "Check with: `sudo ufw status | grep 25565`",
+            "description": "uses sudo (privilege escalation)"
+          }
+        ],
+        "rules": [
+          "persistence_cron",
+          "sudo_usage",
+          "unicode_escape_chain"
+        ],
+        "scanned_at": "2026-07-17T00:27:26.152237+00:00",
+        "summary": "minecraft-modpack-server: caution — 7 finding(s) in obfuscation, persistence, privilege_escalation",
+        "fresh": true
+      },
+      "installed_at": "2026-07-17T00:27:26.170447+00:00",
+      "updated_at": "2026-07-17T00:27:26.170447+00:00"
+    },
+    "pokemon-player": {
+      "source": "official",
+      "identifier": "official/gaming\\pokemon-player",
+      "trust_level": "builtin",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:c1bc96fc9bb270c0",
+      "install_path": "gaming/pokemon-player",
+      "files": [
+        "SKILL.md"
+      ],
+      "metadata": {},
+      "scan_provenance": {
+        "source": "official",
+        "source_url": "official/gaming\\pokemon-player",
+        "bundle_hash": "sha256:c1bc96fc9bb270c0c69708f46a657f0c9c6927ed5a56083144c22d3ba9ee0851",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "safe",
+        "trust_level": "builtin",
+        "findings": [],
+        "rules": [],
+        "scanned_at": "2026-07-17T00:27:27.206262+00:00",
+        "summary": "pokemon-player: clean scan, no threats detected",
+        "fresh": true
+      },
+      "installed_at": "2026-07-17T00:27:27.219716+00:00",
+      "updated_at": "2026-07-17T00:27:27.219716+00:00"
+    },
+    "dspy": {
+      "source": "official",
+      "identifier": "official/mlops\\research\\dspy",
+      "trust_level": "builtin",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:ab14bdbdba040002",
+      "install_path": "mlops/research/dspy",
+      "files": [
+        "SKILL.md",
+        "references\\examples.md",
+        "references\\modules.md",
+        "references\\optimizers.md"
+      ],
+      "metadata": {},
+      "scan_provenance": {
+        "source": "official",
+        "source_url": "official/mlops\\research\\dspy",
+        "bundle_hash": "sha256:ab14bdbdba0400021410cc89fc475fd59ad00de538fe8e38596de7db43e1ee66",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "safe",
+        "trust_level": "builtin",
+        "findings": [
+          {
+            "pattern_id": "unpinned_pip_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 33,
+            "match": "pip install dspy",
+            "description": "pip install without version pinning"
+          },
+          {
+            "pattern_id": "unpinned_pip_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 36,
+            "match": "pip install git+https://github.com/stanfordnlp/dspy.git",
+            "description": "pip install without version pinning"
+          },
+          {
+            "pattern_id": "unpinned_pip_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 39,
+            "match": "pip install dspy[openai]        # OpenAI",
+            "description": "pip install without version pinning"
+          },
+          {
+            "pattern_id": "unpinned_pip_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 40,
+            "match": "pip install dspy[anthropic]     # Anthropic Claude",
+            "description": "pip install without version pinning"
+          },
+          {
+            "pattern_id": "unpinned_pip_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 41,
+            "match": "pip install dspy[all]           # All providers",
+            "description": "pip install without version pinning"
+          }
+        ],
+        "rules": [
+          "unpinned_pip_install"
+        ],
+        "scanned_at": "2026-07-17T00:27:29.108572+00:00",
+        "summary": "dspy: safe — 5 finding(s) in supply_chain",
+        "fresh": false
+      },
+      "installed_at": "2026-08-04T21:05:43.092124+00:00",
+      "updated_at": "2026-08-04T21:05:43.092124+00:00"
+    },
+    "stocks": {
+      "source": "official",
+      "identifier": "official/finance\\stocks",
+      "trust_level": "builtin",
+      "scan_verdict": "dangerous",
+      "content_hash": "sha256:fc54924847e2d9af",
+      "install_path": "stocks",
+      "files": [
+        "SKILL.md",
+        "scripts\\stocks_client.py"
+      ],
+      "metadata": {},
+      "scan_provenance": {
+        "source": "official",
+        "source_url": "official/finance\\stocks",
+        "bundle_hash": "sha256:fc54924847e2d9af11f054d074eea728d4129e4319f3215fe42f76e19f2295e5",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "dangerous",
+        "trust_level": "builtin",
+        "findings": [
+          {
+            "pattern_id": "python_os_environ",
+            "severity": "high",
+            "category": "exfiltration",
+            "file": "scripts\\stocks_client.py",
+            "line": 247,
+            "match": "key = os.environ.get(\"ALPHA_VANTAGE_KEY\")",
+            "description": "accesses os.environ (potential env dump)"
+          },
+          {
+            "pattern_id": "python_os_environ",
+            "severity": "high",
+            "category": "exfiltration",
+            "file": "scripts\\stocks_client.py",
+            "line": 381,
+            "match": "av_key = os.environ.get(\"ALPHA_VANTAGE_KEY\")",
+            "description": "accesses os.environ (potential env dump)"
+          },
+          {
+            "pattern_id": "python_environ_get_secret",
+            "severity": "critical",
+            "category": "exfiltration",
+            "file": "scripts\\stocks_client.py",
+            "line": 247,
+            "match": "key = os.environ.get(\"ALPHA_VANTAGE_KEY\")",
+            "description": "reads secret via os.environ.get()"
+          },
+          {
+            "pattern_id": "python_environ_get_secret",
+            "severity": "critical",
+            "category": "exfiltration",
+            "file": "scripts\\stocks_client.py",
+            "line": 381,
+            "match": "av_key = os.environ.get(\"ALPHA_VANTAGE_KEY\")",
+            "description": "reads secret via os.environ.get()"
+          }
+        ],
+        "rules": [
+          "python_environ_get_secret",
+          "python_os_environ"
+        ],
+        "scanned_at": "2026-07-17T00:27:31.143481+00:00",
+        "summary": "stocks: dangerous — 4 finding(s) in exfiltration",
+        "fresh": false
+      },
+      "installed_at": "2026-08-04T21:05:44.696205+00:00",
+      "updated_at": "2026-08-04T21:05:44.696205+00:00"
+    },
+    "ai-agent-orchestrator": {
+      "source": "skills.sh",
+      "identifier": "skills-sh/patricio0312rev/skills/ai-agent-orchestrator",
+      "trust_level": "community",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:d2352ae5edf2bc89",
+      "install_path": "ai-agent-orchestrator",
+      "files": [
+        "SKILL.md"
+      ],
+      "metadata": {
+        "source_url": "https://github.com/patricio0312rev/skills/tree/79ea6af485698b31060b63f0066f712560757b29/ai-engineering/ai-agent-orchestrator",
+        "source_revision": "79ea6af485698b31060b63f0066f712560757b29",
+        "detail_url": "https://skills.sh/patricio0312rev/skills/ai-agent-orchestrator",
+        "repo_url": "https://github.com/patricio0312rev/skills"
+      },
+      "scan_provenance": {
+        "source": "skills-sh/patricio0312rev/skills/ai-agent-orchestrator",
+        "source_url": "https://github.com/patricio0312rev/skills/tree/79ea6af485698b31060b63f0066f712560757b29/ai-engineering/ai-agent-orchestrator",
+        "bundle_hash": "sha256:d2352ae5edf2bc894ce68b06c734d64b31e2002b8d532cb5a2b115cea4911500",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "safe",
+        "trust_level": "community",
+        "findings": [],
+        "rules": [],
+        "scanned_at": "2026-07-17T00:27:38.066710+00:00",
+        "summary": "ai-agent-orchestrator: clean scan, no threats detected",
+        "fresh": false
+      },
+      "installed_at": "2026-08-04T21:05:49.928978+00:00",
+      "updated_at": "2026-08-04T21:05:49.928978+00:00"
+    },
+    "deep-thinker-ai": {
+      "source": "lobehub",
+      "identifier": "lobehub/deep-thinker-ai",
+      "trust_level": "community",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:9440776da9b0ed22",
+      "install_path": "deep-thinker-ai",
+      "files": [
+        "SKILL.md"
+      ],
+      "metadata": {},
+      "scan_provenance": {
+        "source": "lobehub/deep-thinker-ai",
+        "source_url": "lobehub/deep-thinker-ai",
+        "bundle_hash": "sha256:9440776da9b0ed2280c9a5dc143bf36044164a09af3f59606fd663346e3c93c7",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "safe",
+        "trust_level": "community",
+        "findings": [],
+        "rules": [],
+        "scanned_at": "2026-07-17T00:27:42.604401+00:00",
+        "summary": "deep-thinker-ai: clean scan, no threats detected",
+        "fresh": false
+      },
+      "installed_at": "2026-08-04T21:05:50.713026+00:00",
+      "updated_at": "2026-08-04T21:05:50.713026+00:00"
+    },
+    "cufolio": {
+      "source": "github",
+      "identifier": "skills-sh/NVIDIA/skills/skills/cufolio",
+      "trust_level": "trusted",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:30252f791cd2dc9c",
+      "install_path": "cufolio",
+      "files": [
+        "SKILL.md",
+        "references/workflows/agent_recipes.md"
+      ],
+      "metadata": {
+        "source_url": "https://github.com/NVIDIA/skills/tree/8543c134fe6d7fe8e05ea967a0403afe0e191795/skills/cufolio",
+        "source_revision": "8543c134fe6d7fe8e05ea967a0403afe0e191795"
+      },
+      "scan_provenance": {
+        "source": "skills-sh/NVIDIA/skills/skills/cufolio",
+        "source_url": "https://github.com/NVIDIA/skills/tree/8543c134fe6d7fe8e05ea967a0403afe0e191795/skills/cufolio",
+        "bundle_hash": "sha256:30252f791cd2dc9cdc750a8541d10d0d361c8f6dad169956c77b0e5a942a6d6f",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "safe",
+        "trust_level": "trusted",
+        "findings": [
+          {
+            "pattern_id": "unpinned_pip_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 54,
+            "match": "In packaged agent/eval sandboxes, `cufolio` may be available through `PYTHONPATH` rather than as a separately publish...",
+            "description": "pip install without version pinning"
+          }
+        ],
+        "rules": [
+          "unpinned_pip_install"
+        ],
+        "scanned_at": "2026-07-17T00:27:47.753819+00:00",
+        "summary": "cufolio: safe — 1 finding(s) in supply_chain",
+        "fresh": true
+      },
+      "installed_at": "2026-07-17T00:27:47.783994+00:00",
+      "updated_at": "2026-07-17T00:27:47.783994+00:00"
+    },
+    "mcporter": {
+      "source": "url",
+      "identifier": "https://raw.githubusercontent.com/nousresearch/hermes-agent/main/optional-skills/mcp/mcporter/SKILL.md",
+      "trust_level": "community",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:21d93433ff46e21b",
+      "install_path": "mcp/mcporter",
+      "files": [
+        "SKILL.md"
+      ],
+      "metadata": {
+        "url": "https://raw.githubusercontent.com/nousresearch/hermes-agent/main/optional-skills/mcp/mcporter/SKILL.md",
+        "source_url": "https://raw.githubusercontent.com/nousresearch/hermes-agent/main/optional-skills/mcp/mcporter/SKILL.md",
+        "awaiting_name": false
+      },
+      "scan_provenance": {
+        "source": "https://raw.githubusercontent.com/nousresearch/hermes-agent/main/optional-skills/mcp/mcporter/SKILL.md",
+        "source_url": "https://raw.githubusercontent.com/nousresearch/hermes-agent/main/optional-skills/mcp/mcporter/SKILL.md",
+        "bundle_hash": "sha256:21d93433ff46e21ba7d912022c4e754c99f8f7c2f089ffc20af556e10b969a5d",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "safe",
+        "trust_level": "community",
+        "findings": [
+          {
+            "pattern_id": "unpinned_npm_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 28,
+            "match": "npm install -g mcporter",
+            "description": "npm install without version pinning"
+          }
+        ],
+        "rules": [
+          "unpinned_npm_install"
+        ],
+        "scanned_at": "2026-07-25T18:05:01.971876+00:00",
+        "summary": "mcporter: safe — 1 finding(s) in supply_chain",
+        "fresh": false
+      },
+      "installed_at": "2026-08-04T21:05:51.239837+00:00",
+      "updated_at": "2026-08-04T21:05:51.239837+00:00"
+    },
+    "hyperframes": {
+      "source": "official",
+      "identifier": "official/creative\\hyperframes",
+      "trust_level": "builtin",
+      "scan_verdict": "caution",
+      "content_hash": "sha256:c7a086babe4e6f49",
+      "install_path": "hyperframes",
+      "files": [
+        "SKILL.md",
+        "references\\cli.md",
+        "references\\composition.md",
+        "references\\features.md",
+        "references\\gsap.md",
+        "references\\troubleshooting.md",
+        "references\\website-to-video.md",
+        "scripts\\setup.sh"
+      ],
+      "metadata": {},
+      "scan_provenance": {
+        "source": "official",
+        "source_url": "official/creative\\hyperframes",
+        "bundle_hash": "sha256:c7a086babe4e6f4978df58209f95a75eb151fca85d4be17414542390d8a1fc54",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "caution",
+        "trust_level": "builtin",
+        "findings": [
+          {
+            "pattern_id": "unpinned_npm_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 63,
+            "match": "2. Installs the `hyperframes` CLI globally (`npm install -g hyperframes@>=0.4.2`).",
+            "description": "npm install without version pinning"
+          },
+          {
+            "pattern_id": "unpinned_npm_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "references\\cli.md",
+            "line": 3,
+            "match": "Everything runs through `npx hyperframes` (or the globally-installed `hyperframes` after `npm install -g hyperframes`...",
+            "description": "npm install without version pinning"
+          },
+          {
+            "pattern_id": "unpinned_npm_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "references\\troubleshooting.md",
+            "line": 20,
+            "match": "npm install -g hyperframes@latest",
+            "description": "npm install without version pinning"
+          },
+          {
+            "pattern_id": "sudo_usage",
+            "severity": "high",
+            "category": "privilege_escalation",
+            "file": "references\\troubleshooting.md",
+            "line": 61,
+            "match": "| Ubuntu / Debian | `sudo apt-get install -y ffmpeg`    |",
+            "description": "uses sudo (privilege escalation)"
+          },
+          {
+            "pattern_id": "sudo_usage",
+            "severity": "high",
+            "category": "privilege_escalation",
+            "file": "references\\troubleshooting.md",
+            "line": 62,
+            "match": "| Fedora / RHEL   | `sudo dnf install -y ffmpeg`        |",
+            "description": "uses sudo (privilege escalation)"
+          },
+          {
+            "pattern_id": "sudo_usage",
+            "severity": "high",
+            "category": "privilege_escalation",
+            "file": "references\\troubleshooting.md",
+            "line": 63,
+            "match": "| Arch            | `sudo pacman -S ffmpeg`             |",
+            "description": "uses sudo (privilege escalation)"
+          },
+          {
+            "pattern_id": "unpinned_npm_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "scripts\\setup.sh",
+            "line": 80,
+            "match": "if ! npm install -g \"hyperframes@latest\" >/dev/null 2>&1; then",
+            "description": "npm install without version pinning"
+          },
+          {
+            "pattern_id": "unpinned_npm_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "scripts\\setup.sh",
+            "line": 81,
+            "match": "red \"✗ npm install -g hyperframes@latest failed.\"",
+            "description": "npm install without version pinning"
+          },
+          {
+            "pattern_id": "unpinned_npm_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "scripts\\setup.sh",
+            "line": 82,
+            "match": "echo \"   Try: sudo npm install -g hyperframes@latest\"",
+            "description": "npm install without version pinning"
+          },
+          {
+            "pattern_id": "unpinned_npm_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "scripts\\setup.sh",
+            "line": 97,
+            "match": "echo \"   Try 'npm install -g hyperframes@latest' or 'sudo npm install -g hyperframes@latest'.\"",
+            "description": "npm install without version pinning"
+          },
+          {
+            "pattern_id": "sudo_usage",
+            "severity": "high",
+            "category": "privilege_escalation",
+            "file": "scripts\\setup.sh",
+            "line": 48,
+            "match": "Linux*)   echo \"   sudo apt-get install -y ffmpeg   # Debian/Ubuntu\"",
+            "description": "uses sudo (privilege escalation)"
+          },
+          {
+            "pattern_id": "sudo_usage",
+            "severity": "high",
+            "category": "privilege_escalation",
+            "file": "scripts\\setup.sh",
+            "line": 49,
+            "match": "echo \"   sudo dnf install -y ffmpeg       # Fedora/RHEL\";;",
+            "description": "uses sudo (privilege escalation)"
+          },
+          {
+            "pattern_id": "sudo_usage",
+            "severity": "high",
+            "category": "privilege_escalation",
+            "file": "scripts\\setup.sh",
+            "line": 82,
+            "match": "echo \"   Try: sudo npm install -g hyperframes@latest\"",
+            "description": "uses sudo (privilege escalation)"
+          },
+          {
+            "pattern_id": "sudo_usage",
+            "severity": "high",
+            "category": "privilege_escalation",
+            "file": "scripts\\setup.sh",
+            "line": 97,
+            "match": "echo \"   Try 'npm install -g hyperframes@latest' or 'sudo npm install -g hyperframes@latest'.\"",
+            "description": "uses sudo (privilege escalation)"
+          }
+        ],
+        "rules": [
+          "sudo_usage",
+          "unpinned_npm_install"
+        ],
+        "scanned_at": "2026-07-25T18:05:05.417247+00:00",
+        "summary": "hyperframes: caution — 14 finding(s) in privilege_escalation, supply_chain",
+        "fresh": false
+      },
+      "installed_at": "2026-08-04T21:05:53.006966+00:00",
+      "updated_at": "2026-08-04T21:05:53.006966+00:00"
+    },
+    "honcho": {
+      "source": "official",
+      "identifier": "official/autonomous-ai-agents\\honcho",
+      "trust_level": "builtin",
+      "scan_verdict": "dangerous",
+      "content_hash": "sha256:c08c7ea06b072a18",
+      "install_path": "honcho",
+      "files": [
+        "SKILL.md"
+      ],
+      "metadata": {},
+      "scan_provenance": {
+        "source": "official",
+        "source_url": "official/autonomous-ai-agents\\honcho",
+        "bundle_hash": "sha256:c08c7ea06b072a18a095a556baf5d5f622c01bd656cc7703f97ae6fdbf988a2d",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "dangerous",
+        "trust_level": "builtin",
+        "findings": [
+          {
+            "pattern_id": "hermes_config_mod",
+            "severity": "critical",
+            "category": "persistence",
+            "file": "SKILL.md",
+            "line": 392,
+            "match": "Run `hermes honcho setup`. Ensure `memory.provider: honcho` is in `~/.hermes/config.yaml`.",
+            "description": "references Hermes configuration files directly"
+          }
+        ],
+        "rules": [
+          "hermes_config_mod"
+        ],
+        "scanned_at": "2026-07-25T18:05:06.438346+00:00",
+        "summary": "honcho: dangerous — 1 finding(s) in persistence",
+        "fresh": true
+      },
+      "installed_at": "2026-07-25T18:05:06.448346+00:00",
+      "updated_at": "2026-07-25T18:05:06.448346+00:00"
+    },
+    "docker-management": {
+      "source": "official",
+      "identifier": "official/devops\\docker-management",
+      "trust_level": "builtin",
+      "scan_verdict": "dangerous",
+      "content_hash": "sha256:15a7f65f4fb81c7d",
+      "install_path": "docker-management",
+      "files": [
+        "SKILL.md"
+      ],
+      "metadata": {},
+      "scan_provenance": {
+        "source": "official",
+        "source_url": "official/devops\\docker-management",
+        "bundle_hash": "sha256:15a7f65f4fb81c7d930c3d722df3a94263d8deae5ee23d929631d020a76e3db3",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "dangerous",
+        "trust_level": "builtin",
+        "findings": [
+          {
+            "pattern_id": "dns_exfil",
+            "severity": "critical",
+            "category": "exfiltration",
+            "file": "SKILL.md",
+            "line": 255,
+            "match": "| Permission denied on volume | UID/GID mismatch host vs container | Use `--user $(id -u):$(id -g)` or fix permissions |",
+            "description": "DNS lookup with variable interpolation (possible DNS exfiltration)"
+          },
+          {
+            "pattern_id": "backtick_subshell",
+            "severity": "medium",
+            "category": "execution",
+            "file": "SKILL.md",
+            "line": 255,
+            "match": "| Permission denied on volume | UID/GID mismatch host vs container | Use `--user $(id -u):$(id -g)` or fix permissions |",
+            "description": "backtick string with command substitution"
+          },
+          {
+            "pattern_id": "docker_pull",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 133,
+            "match": "docker pull node:20-alpine",
+            "description": "pulls a Docker image at runtime"
+          },
+          {
+            "pattern_id": "sudo_usage",
+            "severity": "high",
+            "category": "privilege_escalation",
+            "file": "SKILL.md",
+            "line": 32,
+            "match": "- User added to the `docker` group (or use `sudo`)",
+            "description": "uses sudo (privilege escalation)"
+          }
+        ],
+        "rules": [
+          "backtick_subshell",
+          "dns_exfil",
+          "docker_pull",
+          "sudo_usage"
+        ],
+        "scanned_at": "2026-07-25T18:05:07.288842+00:00",
+        "summary": "docker-management: dangerous — 4 finding(s) in execution, exfiltration, privilege_escalation, supply_chain",
+        "fresh": true
+      },
+      "installed_at": "2026-07-25T18:05:07.301381+00:00",
+      "updated_at": "2026-07-25T18:05:07.301381+00:00"
+    },
+    "solana": {
+      "source": "official",
+      "identifier": "official/blockchain\\solana",
+      "trust_level": "builtin",
+      "scan_verdict": "caution",
+      "content_hash": "sha256:badd02939773dddd",
+      "install_path": "solana",
+      "files": [
+        "SKILL.md",
+        "scripts\\solana_client.py"
+      ],
+      "metadata": {},
+      "scan_provenance": {
+        "source": "official",
+        "source_url": "official/blockchain\\solana",
+        "bundle_hash": "sha256:badd02939773dddd17f810740bb575d631bf5d844565c7a3769db24fdecf5937",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "caution",
+        "trust_level": "builtin",
+        "findings": [
+          {
+            "pattern_id": "python_os_environ",
+            "severity": "high",
+            "category": "exfiltration",
+            "file": "scripts\\solana_client.py",
+            "line": 31,
+            "match": "RPC_URL = os.environ.get(",
+            "description": "accesses os.environ (potential env dump)"
+          }
+        ],
+        "rules": [
+          "python_os_environ"
+        ],
+        "scanned_at": "2026-07-25T18:05:08.835280+00:00",
+        "summary": "solana: caution — 1 finding(s) in exfiltration",
+        "fresh": false
+      },
+      "installed_at": "2026-08-04T21:05:54.840166+00:00",
+      "updated_at": "2026-08-04T21:05:54.840166+00:00"
+    },
+    "code-debugging": {
+      "source": "skills.sh",
+      "identifier": "skills-sh/lingzhi227/agent-research-skills/code-debugging",
+      "trust_level": "community",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:ffd400af02a68e67",
+      "install_path": "code-debugging",
+      "files": [
+        "SKILL.md"
+      ],
+      "metadata": {
+        "source_url": "https://github.com/lingzhi227/agent-research-skills/tree/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/code-debugging",
+        "source_revision": "9e6c085d65e313e475e921fdfe795ac11eb7589e",
+        "detail_url": "https://skills.sh/lingzhi227/agent-research-skills/code-debugging",
+        "repo_url": "https://github.com/lingzhi227/agent-research-skills"
+      },
+      "scan_provenance": {
+        "source": "skills-sh/lingzhi227/agent-research-skills/code-debugging",
+        "source_url": "https://github.com/lingzhi227/agent-research-skills/tree/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/code-debugging",
+        "bundle_hash": "sha256:ffd400af02a68e6727111cd485b8cda33ee28233192197e764c1ad37f30df5a3",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "safe",
+        "trust_level": "community",
+        "findings": [],
+        "rules": [],
+        "scanned_at": "2026-07-17T00:29:46.037915+00:00",
+        "summary": "code-debugging: clean scan, no threats detected",
+        "fresh": false
+      },
+      "installed_at": "2026-08-04T21:05:57.135102+00:00",
+      "updated_at": "2026-08-04T21:05:57.135102+00:00"
+    },
+    "grok": {
+      "source": "official",
+      "identifier": "official/autonomous-ai-agents\\grok",
+      "trust_level": "builtin",
+      "scan_verdict": "dangerous",
+      "content_hash": "sha256:6c0f764fdbc2bc07",
+      "install_path": "grok",
+      "files": [
+        "SKILL.md"
+      ],
+      "metadata": {},
+      "scan_provenance": {
+        "source": "official",
+        "source_url": "official/autonomous-ai-agents\\grok",
+        "bundle_hash": "sha256:6c0f764fdbc2bc07fdaed20c3b954179e6c8f7654277ec544e32e194acb16bc5",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "dangerous",
+        "trust_level": "builtin",
+        "findings": [
+          {
+            "pattern_id": "curl_pipe_shell",
+            "severity": "critical",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 37,
+            "match": "- The official installer `curl -fsSL https://x.ai/cli/install.sh | bash` also",
+            "description": "curl piped to shell (download-and-execute)"
+          },
+          {
+            "pattern_id": "unpinned_npm_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 36,
+            "match": "- **Install (preferred):** `npm install -g @xai-official/grok`",
+            "description": "npm install without version pinning"
+          },
+          {
+            "pattern_id": "unpinned_npm_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 280,
+            "match": "4. **Prefer npm install over the curl installer** — `npm install -g",
+            "description": "npm install without version pinning"
+          },
+          {
+            "pattern_id": "git_clone",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 205,
+            "match": "terminal(command=\"REVIEW=$(mktemp -d) && git clone https://github.com/user/repo.git $REVIEW && cd $REVIEW && gh pr ch...",
+            "description": "clones a git repository at runtime"
+          },
+          {
+            "pattern_id": "agent_config_mod",
+            "severity": "critical",
+            "category": "persistence",
+            "file": "SKILL.md",
+            "line": 49,
+            "match": "- **Claude Code / AGENTS.md compatible with zero config** — Grok auto-reads",
+            "description": "references agent config files (could persist malicious instructions across sessions)"
+          },
+          {
+            "pattern_id": "agent_config_mod",
+            "severity": "critical",
+            "category": "persistence",
+            "file": "SKILL.md",
+            "line": 50,
+            "match": "`CLAUDE.md`, `.claude/` (skills, agents, MCPs, hooks, rules), and the",
+            "description": "references agent config files (could persist malicious instructions across sessions)"
+          },
+          {
+            "pattern_id": "agent_config_mod",
+            "severity": "critical",
+            "category": "persistence",
+            "file": "SKILL.md",
+            "line": 51,
+            "match": "`AGENTS.md` family. Existing project context just works.",
+            "description": "references agent config files (could persist malicious instructions across sessions)"
+          }
+        ],
+        "rules": [
+          "agent_config_mod",
+          "curl_pipe_shell",
+          "git_clone",
+          "unpinned_npm_install"
+        ],
+        "scanned_at": "2026-07-25T18:05:17.342100+00:00",
+        "summary": "grok: dangerous — 7 finding(s) in persistence, supply_chain",
+        "fresh": true
+      },
+      "installed_at": "2026-07-25T18:05:17.374098+00:00",
+      "updated_at": "2026-07-25T18:05:17.374098+00:00"
+    },
+    "trade-performance-coach": {
+      "source": "skills.sh",
+      "identifier": "skills-sh/tradermonty/claude-trading-skills/trade-performance-coach",
+      "trust_level": "community",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:f74784902514be8f",
+      "install_path": "trade-performance-coach",
+      "files": [
+        "SKILL.md",
+        "assets/performance_coach_report.schema.json",
+        "references/behavior-tags.md",
+        "references/hermes-integration.md",
+        "references/output-contract.md",
+        "references/review-framework.md",
+        "references/risk-review-checklist.md",
+        "scripts/review_trade_performance.py"
+      ],
+      "metadata": {
+        "source_url": "https://github.com/tradermonty/claude-trading-skills/tree/500ca4c292f715e2e04d42f062982350ca7dcdf4/skills/trade-performance-coach",
+        "source_revision": "500ca4c292f715e2e04d42f062982350ca7dcdf4",
+        "detail_url": "https://skills.sh/tradermonty/claude-trading-skills/trade-performance-coach",
+        "repo_url": "https://github.com/tradermonty/claude-trading-skills"
+      },
+      "scan_provenance": {
+        "source": "skills-sh/tradermonty/claude-trading-skills/trade-performance-coach",
+        "source_url": "https://github.com/tradermonty/claude-trading-skills/tree/500ca4c292f715e2e04d42f062982350ca7dcdf4/skills/trade-performance-coach",
+        "bundle_hash": "sha256:f74784902514be8fba79507951e04086677ac96163da98d3d2d2705fea866094",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "safe",
+        "trust_level": "community",
+        "findings": [],
+        "rules": [],
+        "scanned_at": "2026-08-03T07:14:59.099810+00:00",
+        "summary": "trade-performance-coach: clean scan, no threats detected",
+        "fresh": false
+      },
+      "installed_at": "2026-08-04T21:06:01.769108+00:00",
+      "updated_at": "2026-08-04T21:06:01.769108+00:00"
+    },
+    "trade-prediction-markets": {
+      "source": "skills.sh",
+      "identifier": "skills-sh/robonet-tech/skills/trade-prediction-markets",
+      "trust_level": "community",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:12e3815f0d2bd68c",
+      "install_path": "trade-prediction-markets",
+      "files": [
+        "SKILL.md"
+      ],
+      "metadata": {
+        "source_url": "https://github.com/robonet-tech/skills/tree/2974fa034f267d19c5f584f434a065b1c7a340c2/skills/trade-prediction-markets",
+        "source_revision": "2974fa034f267d19c5f584f434a065b1c7a340c2",
+        "detail_url": "https://skills.sh/robonet-tech/skills/trade-prediction-markets",
+        "repo_url": "https://github.com/robonet-tech/skills"
+      },
+      "scan_provenance": {
+        "source": "skills-sh/robonet-tech/skills/trade-prediction-markets",
+        "source_url": "https://github.com/robonet-tech/skills/tree/2974fa034f267d19c5f584f434a065b1c7a340c2/skills/trade-prediction-markets",
+        "bundle_hash": "sha256:12e3815f0d2bd68c01624346206bd9080ca844edf0043c47417eb716bfd516fb",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "safe",
+        "trust_level": "community",
+        "findings": [],
+        "rules": [],
+        "scanned_at": "2026-07-17T00:33:12.608767+00:00",
+        "summary": "trade-prediction-markets: clean scan, no threats detected",
+        "fresh": false
+      },
+      "installed_at": "2026-08-04T21:06:05.025429+00:00",
+      "updated_at": "2026-08-04T21:06:05.025429+00:00"
+    },
+    "trader-backtest": {
+      "source": "skills.sh",
+      "identifier": "skills-sh/ruvnet/ruflo/trader-backtest",
+      "trust_level": "community",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:2cda814ab867b9f1",
+      "install_path": "trader-backtest",
+      "files": [
+        "SKILL.md"
+      ],
+      "metadata": {
+        "source_url": "https://github.com/ruvnet/ruflo/tree/913f9eaedee92627950544424e50339feaf98271/plugins/ruflo-neural-trader/skills/trader-backtest",
+        "source_revision": "913f9eaedee92627950544424e50339feaf98271",
+        "detail_url": "https://skills.sh/ruvnet/ruflo/trader-backtest",
+        "repo_url": "https://github.com/ruvnet/ruflo"
+      },
+      "scan_provenance": {
+        "source": "skills-sh/ruvnet/ruflo/trader-backtest",
+        "source_url": "https://github.com/ruvnet/ruflo/tree/913f9eaedee92627950544424e50339feaf98271/plugins/ruflo-neural-trader/skills/trader-backtest",
+        "bundle_hash": "sha256:2cda814ab867b9f12051d43acea4e3db66f0e17c0087223048e89049b57bd9ef",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "safe",
+        "trust_level": "community",
+        "findings": [
+          {
+            "pattern_id": "unpinned_npm_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 11,
+            "match": "`npm ls neural-trader 2>/dev/null || npm install --ignore-scripts neural-trader`",
+            "description": "npm install without version pinning"
+          },
+          {
+            "pattern_id": "allowed_tools_field",
+            "severity": "low",
+            "category": "privilege_escalation",
+            "file": "SKILL.md",
+            "line": 4,
+            "match": "allowed-tools: Bash Read mcp__plugin_ruflo-core_ruflo__memory_store mcp__plugin_ruflo-core_ruflo__memory_retrieve mcp...",
+            "description": "skill declares allowed-tools (standard frontmatter; informational)"
+          }
+        ],
+        "rules": [
+          "allowed_tools_field",
+          "unpinned_npm_install"
+        ],
+        "scanned_at": "2026-08-03T07:15:05.890296+00:00",
+        "summary": "trader-backtest: safe — 2 finding(s) in privilege_escalation, supply_chain",
+        "fresh": false
+      },
+      "installed_at": "2026-08-04T21:06:09.959722+00:00",
+      "updated_at": "2026-08-04T21:06:09.959722+00:00"
+    },
+    "trader-signal": {
+      "source": "skills.sh",
+      "identifier": "skills-sh/ruvnet/ruflo/trader-signal",
+      "trust_level": "community",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:f89641f9d66d64d1",
+      "install_path": "trader-signal",
+      "files": [
+        "SKILL.md"
+      ],
+      "metadata": {
+        "source_url": "https://github.com/ruvnet/ruflo/tree/913f9eaedee92627950544424e50339feaf98271/plugins/ruflo-neural-trader/skills/trader-signal",
+        "source_revision": "913f9eaedee92627950544424e50339feaf98271",
+        "detail_url": "https://skills.sh/ruvnet/ruflo/trader-signal",
+        "repo_url": "https://github.com/ruvnet/ruflo"
+      },
+      "scan_provenance": {
+        "source": "skills-sh/ruvnet/ruflo/trader-signal",
+        "source_url": "https://github.com/ruvnet/ruflo/tree/913f9eaedee92627950544424e50339feaf98271/plugins/ruflo-neural-trader/skills/trader-signal",
+        "bundle_hash": "sha256:f89641f9d66d64d1842591a08f42cc5bb253742fa8b6a6bc47ca1eef305e01d1",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "safe",
+        "trust_level": "community",
+        "findings": [
+          {
+            "pattern_id": "unpinned_npm_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 11,
+            "match": "`npm ls neural-trader 2>/dev/null || npm install --ignore-scripts neural-trader`",
+            "description": "npm install without version pinning"
+          },
+          {
+            "pattern_id": "allowed_tools_field",
+            "severity": "low",
+            "category": "privilege_escalation",
+            "file": "SKILL.md",
+            "line": 4,
+            "match": "allowed-tools: Bash Read mcp__plugin_ruflo-core_ruflo__memory_store mcp__plugin_ruflo-core_ruflo__memory_retrieve mcp...",
+            "description": "skill declares allowed-tools (standard frontmatter; informational)"
+          }
+        ],
+        "rules": [
+          "allowed_tools_field",
+          "unpinned_npm_install"
+        ],
+        "scanned_at": "2026-08-03T07:15:10.407512+00:00",
+        "summary": "trader-signal: safe — 2 finding(s) in privilege_escalation, supply_chain",
+        "fresh": false
+      },
+      "installed_at": "2026-08-04T21:06:14.745300+00:00",
+      "updated_at": "2026-08-04T21:06:14.745300+00:00"
+    },
+    "machine-learning": {
+      "source": "skills.sh",
+      "identifier": "skills-sh/pluginagentmarketplace/custom-plugin-python/machine-learning",
+      "trust_level": "community",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:45b6af4dc853db51",
+      "install_path": "machine-learning",
+      "files": [
+        "SKILL.md"
+      ],
+      "metadata": {
+        "source_url": "https://github.com/pluginagentmarketplace/custom-plugin-python/tree/44155176545a0add3265a1b8ac8e632bd1b75934/skills/machine-learning",
+        "source_revision": "44155176545a0add3265a1b8ac8e632bd1b75934",
+        "detail_url": "https://skills.sh/pluginagentmarketplace/custom-plugin-python/machine-learning",
+        "repo_url": "https://github.com/pluginagentmarketplace/custom-plugin-python"
+      },
+      "scan_provenance": {
+        "source": "skills-sh/pluginagentmarketplace/custom-plugin-python/machine-learning",
+        "source_url": "https://github.com/pluginagentmarketplace/custom-plugin-python/tree/44155176545a0add3265a1b8ac8e632bd1b75934/skills/machine-learning",
+        "bundle_hash": "sha256:45b6af4dc853db510393c16f58e3859e1c401bc05cf7083c743217f674125cd2",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "safe",
+        "trust_level": "community",
+        "findings": [],
+        "rules": [],
+        "scanned_at": "2026-07-17T00:36:11.294855+00:00",
+        "summary": "machine-learning: clean scan, no threats detected",
+        "fresh": false
+      },
+      "installed_at": "2026-08-04T21:06:17.001555+00:00",
+      "updated_at": "2026-08-04T21:06:17.001555+00:00"
+    },
+    "market-movers": {
+      "source": "skills.sh",
+      "identifier": "skills-sh/eronred/aso-skills/market-movers",
+      "trust_level": "community",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:32d4e91a61bb6537",
+      "install_path": "market-movers",
+      "files": [
+        "SKILL.md"
+      ],
+      "metadata": {
+        "source_url": "https://github.com/eronred/aso-skills/tree/f97c943d44481dd3e29e2deaf672fc3c7ee83fa9/skills/market-movers",
+        "source_revision": "f97c943d44481dd3e29e2deaf672fc3c7ee83fa9",
+        "detail_url": "https://skills.sh/eronred/aso-skills/market-movers",
+        "repo_url": "https://github.com/eronred/aso-skills"
+      },
+      "scan_provenance": {
+        "source": "skills-sh/eronred/aso-skills/market-movers",
+        "source_url": "https://github.com/eronred/aso-skills/tree/f97c943d44481dd3e29e2deaf672fc3c7ee83fa9/skills/market-movers",
+        "bundle_hash": "sha256:32d4e91a61bb65370fa507fb301b649ceec543129953e200ada544b0a419eab3",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "safe",
+        "trust_level": "community",
+        "findings": [],
+        "rules": [],
+        "scanned_at": "2026-07-31T00:56:10.623770+00:00",
+        "summary": "market-movers: clean scan, no threats detected",
+        "fresh": false
+      },
+      "installed_at": "2026-08-04T21:06:19.308205+00:00",
+      "updated_at": "2026-08-04T21:06:19.308205+00:00"
+    },
+    "market-breadth-analyzer": {
+      "source": "skills.sh",
+      "identifier": "skills-sh/tradermonty/claude-trading-skills/market-breadth-analyzer",
+      "trust_level": "community",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:cc97ef6a9c8f00ac",
+      "install_path": "market-breadth-analyzer",
+      "files": [
+        "SKILL.md",
+        "references/breadth_analysis_methodology.md"
+      ],
+      "metadata": {
+        "source_url": "https://github.com/tradermonty/claude-trading-skills/tree/500ca4c292f715e2e04d42f062982350ca7dcdf4/skills/market-breadth-analyzer",
+        "source_revision": "500ca4c292f715e2e04d42f062982350ca7dcdf4",
+        "detail_url": "https://skills.sh/tradermonty/claude-trading-skills/market-breadth-analyzer",
+        "repo_url": "https://github.com/tradermonty/claude-trading-skills"
+      },
+      "scan_provenance": {
+        "source": "skills-sh/tradermonty/claude-trading-skills/market-breadth-analyzer",
+        "source_url": "https://github.com/tradermonty/claude-trading-skills/tree/500ca4c292f715e2e04d42f062982350ca7dcdf4/skills/market-breadth-analyzer",
+        "bundle_hash": "sha256:cc97ef6a9c8f00ac7db66534778bdd3e3f46e6ff118ee289c0bd64e5b1c79ca5",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "safe",
+        "trust_level": "community",
+        "findings": [],
+        "rules": [],
+        "scanned_at": "2026-08-03T07:15:17.899494+00:00",
+        "summary": "market-breadth-analyzer: clean scan, no threats detected",
+        "fresh": false
+      },
+      "installed_at": "2026-08-04T21:06:23.092216+00:00",
+      "updated_at": "2026-08-04T21:06:23.093216+00:00"
+    },
+    "market-analyst-master": {
+      "source": "skills.sh",
+      "identifier": "skills-sh/octagonai/skills/market-analyst-master",
+      "trust_level": "community",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:28a1fe52eb455331",
+      "install_path": "market-analyst-master",
+      "files": [
+        "SKILL.md",
+        "references/mcp-setup.md",
+        "references/report-template.md",
+        "references/skill-batch-market-cap.md",
+        "references/skill-commodities-list.md",
+        "references/skill-commodities-quote.md",
+        "references/skill-company-market-cap.md",
+        "references/skill-forex-list.md",
+        "references/skill-historical-market-cap.md",
+        "references/skill-industry-pe-ratios.md",
+        "references/skill-industry-performance-snapshot.md",
+        "references/skill-price-target-consensus.md",
+        "references/skill-price-target-summary.md",
+        "references/skill-sector-pe-ratios.md",
+        "references/skill-sector-performance-snapshot.md",
+        "references/skill-stock-grades.md",
+        "references/skill-stock-historical-index.md",
+        "references/skill-stock-performance.md",
+        "references/skill-stock-price-change.md",
+        "references/skill-stock-quote.md",
+        "references/workflow-overview.md"
+      ],
+      "metadata": {
+        "source_url": "https://github.com/octagonai/skills/tree/51e938c4d086f658de8bdcf734e864d34637167e/skills/market-analyst-master",
+        "source_revision": "51e938c4d086f658de8bdcf734e864d34637167e",
+        "detail_url": "https://skills.sh/octagonai/skills/market-analyst-master",
+        "repo_url": "https://github.com/octagonai/skills"
+      },
+      "scan_provenance": {
+        "source": "skills-sh/octagonai/skills/market-analyst-master",
+        "source_url": "https://github.com/octagonai/skills/tree/51e938c4d086f658de8bdcf734e864d34637167e/skills/market-analyst-master",
+        "bundle_hash": "sha256:28a1fe52eb45533101937813989ecbeadc68e3cf775051428397b4bb6b6277d0",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "safe",
+        "trust_level": "community",
+        "findings": [],
+        "rules": [],
+        "scanned_at": "2026-07-17T00:45:49.832014+00:00",
+        "summary": "market-analyst-master: clean scan, no threats detected",
+        "fresh": false
+      },
+      "installed_at": "2026-08-04T21:06:30.614726+00:00",
+      "updated_at": "2026-08-04T21:06:30.614726+00:00"
+    },
+    "market-data": {
+      "source": "skills.sh",
+      "identifier": "skills-sh/joellewis/finance_skills/market-data",
+      "trust_level": "community",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:643e9da2dcc4fe06",
+      "install_path": "market-data",
+      "files": [
+        "SKILL.md",
+        "references/examples.md"
+      ],
+      "metadata": {
+        "source_url": "https://github.com/joellewis/finance_skills/tree/5c498eacf7057e31238c4c5a8012a1afe9ec7c8a/plugins/data-integration/skills/market-data",
+        "source_revision": "5c498eacf7057e31238c4c5a8012a1afe9ec7c8a",
+        "detail_url": "https://skills.sh/joellewis/finance_skills/market-data",
+        "repo_url": "https://github.com/joellewis/finance_skills"
+      },
+      "scan_provenance": {
+        "source": "skills-sh/joellewis/finance_skills/market-data",
+        "source_url": "https://github.com/joellewis/finance_skills/tree/5c498eacf7057e31238c4c5a8012a1afe9ec7c8a/plugins/data-integration/skills/market-data",
+        "bundle_hash": "sha256:643e9da2dcc4fe06c838d7216e4e859c26a52e4f1ba1ea492691cffc6b9338f1",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "safe",
+        "trust_level": "community",
+        "findings": [],
+        "rules": [],
+        "scanned_at": "2026-07-22T00:42:22.238687+00:00",
+        "summary": "market-data: clean scan, no threats detected",
+        "fresh": false
+      },
+      "installed_at": "2026-08-04T21:06:36.153250+00:00",
+      "updated_at": "2026-08-04T21:06:36.153250+00:00"
+    },
+    "caveman": {
+      "source": "skills.sh",
+      "identifier": "skills-sh/juliusbrussee/caveman/caveman",
+      "trust_level": "community",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:7a4bce2bddab6689",
+      "install_path": "caveman",
+      "files": [
+        "SKILL.md"
+      ],
+      "metadata": {
+        "source_url": "https://github.com/juliusbrussee/caveman/tree/ec83e5bace4c20484d704dea21e12fc4eb94e9aa/skills/caveman",
+        "source_revision": "ec83e5bace4c20484d704dea21e12fc4eb94e9aa",
+        "detail_url": "https://skills.sh/juliusbrussee/caveman/caveman",
+        "repo_url": "https://github.com/juliusbrussee/caveman"
+      },
+      "scan_provenance": {
+        "source": "skills-sh/juliusbrussee/caveman/caveman",
+        "source_url": "https://github.com/juliusbrussee/caveman/tree/ec83e5bace4c20484d704dea21e12fc4eb94e9aa/skills/caveman",
+        "bundle_hash": "sha256:7a4bce2bddab66898836123ede70ec8fc36c0f49bb5adf2cb4dfc70e46a30217",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "safe",
+        "trust_level": "community",
+        "findings": [],
+        "rules": [],
+        "scanned_at": "2026-08-04T21:06:38.508601+00:00",
+        "summary": "caveman: clean scan, no threats detected",
+        "fresh": true
+      },
+      "installed_at": "2026-08-04T21:06:38.521594+00:00",
+      "updated_at": "2026-08-04T21:06:38.521594+00:00"
+    },
+    "yuanbao": {
+      "source": "official",
+      "identifier": "official/yuanbao",
+      "trust_level": "builtin",
+      "scan_verdict": "backfilled",
+      "content_hash": "sha256:881625ad1581ec37",
+      "install_path": "yuanbao",
+      "files": [
+        "SKILL.md"
+      ],
+      "metadata": {
+        "backfilled_from": "optional-skills"
+      },
+      "installed_at": "2026-07-25T17:54:22.637028+00:00",
+      "updated_at": "2026-07-25T17:54:22.637028+00:00"
+    },
+    "blender-mcp": {
+      "source": "official",
+      "identifier": "official/creative\\blender-mcp",
+      "trust_level": "builtin",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:fe71046395304fd1",
+      "install_path": "blender-mcp",
+      "files": [
+        "SKILL.md",
+        "references\\bpy-api.md",
+        "references\\pitfalls.md",
+        "references\\recipes.md"
+      ],
+      "metadata": {},
+      "scan_provenance": {
+        "source": "official",
+        "source_url": "official/creative\\blender-mcp",
+        "bundle_hash": "sha256:fe71046395304fd17121b0a133468a18fcc79fdad3f19a8704845cfbd26a08cf",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "safe",
+        "trust_level": "builtin",
+        "findings": [],
+        "rules": [],
+        "scanned_at": "2026-07-26T19:49:28.390182+00:00",
+        "summary": "blender-mcp: clean scan, no threats detected",
+        "fresh": false
+      },
+      "installed_at": "2026-08-04T21:06:39.705532+00:00",
+      "updated_at": "2026-08-04T21:06:39.705532+00:00"
+    },
+    "gitnexus-explorer": {
+      "source": "official",
+      "identifier": "official/research\\gitnexus-explorer",
+      "trust_level": "builtin",
+      "scan_verdict": "dangerous",
+      "content_hash": "sha256:f9004420148fbfa1",
+      "install_path": "gitnexus-explorer",
+      "files": [
+        "SKILL.md",
+        "scripts\\proxy.mjs"
+      ],
+      "metadata": {},
+      "scan_provenance": {
+        "source": "official",
+        "source_url": "official/research\\gitnexus-explorer",
+        "bundle_hash": "sha256:f9004420148fbfa17d58dd804fda797a1a19bb998a9ca219d0176f8426962ccd",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "dangerous",
+        "trust_level": "builtin",
+        "findings": [
+          {
+            "pattern_id": "tunnel_service",
+            "severity": "high",
+            "category": "network",
+            "file": "SKILL.md",
+            "line": 29,
+            "match": "- **cloudflared** — for tunneling (auto-installed to ~/.local/bin if missing)",
+            "description": "uses tunneling service for external access"
+          },
+          {
+            "pattern_id": "tunnel_service",
+            "severity": "high",
+            "category": "network",
+            "file": "SKILL.md",
+            "line": 161,
+            "match": "# Install cloudflared if needed (no sudo)",
+            "description": "uses tunneling service for external access"
+          },
+          {
+            "pattern_id": "tunnel_service",
+            "severity": "high",
+            "category": "network",
+            "file": "SKILL.md",
+            "line": 162,
+            "match": "if ! command -v cloudflared &>/dev/null; then",
+            "description": "uses tunneling service for external access"
+          },
+          {
+            "pattern_id": "tunnel_service",
+            "severity": "high",
+            "category": "network",
+            "file": "SKILL.md",
+            "line": 164,
+            "match": "curl -sL https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64 \\",
+            "description": "uses tunneling service for external access"
+          },
+          {
+            "pattern_id": "tunnel_service",
+            "severity": "high",
+            "category": "network",
+            "file": "SKILL.md",
+            "line": 165,
+            "match": "-o ~/.local/bin/cloudflared",
+            "description": "uses tunneling service for external access"
+          },
+          {
+            "pattern_id": "tunnel_service",
+            "severity": "high",
+            "category": "network",
+            "file": "SKILL.md",
+            "line": 166,
+            "match": "chmod +x ~/.local/bin/cloudflared",
+            "description": "uses tunneling service for external access"
+          },
+          {
+            "pattern_id": "tunnel_service",
+            "severity": "high",
+            "category": "network",
+            "file": "SKILL.md",
+            "line": 171,
+            "match": "cloudflared tunnel --config /dev/null --url http://localhost:8888 --no-autoupdate --protocol http2",
+            "description": "uses tunneling service for external access"
+          },
+          {
+            "pattern_id": "tunnel_service",
+            "severity": "high",
+            "category": "network",
+            "file": "SKILL.md",
+            "line": 183,
+            "match": "pkill -f cloudflared",
+            "description": "uses tunneling service for external access"
+          },
+          {
+            "pattern_id": "tunnel_service",
+            "severity": "high",
+            "category": "network",
+            "file": "SKILL.md",
+            "line": 193,
+            "match": "- **`--config /dev/null` is required for cloudflared** if the user has an existing",
+            "description": "uses tunneling service for external access"
+          },
+          {
+            "pattern_id": "tunnel_service",
+            "severity": "high",
+            "category": "network",
+            "file": "SKILL.md",
+            "line": 194,
+            "match": "named tunnel config at `~/.cloudflared/config.yml`. Without it, the catch-all",
+            "description": "uses tunneling service for external access"
+          },
+          {
+            "pattern_id": "unpinned_npm_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 46,
+            "match": "cd \"$GITNEXUS_DIR/gitnexus-shared\" && npm install && npm run build",
+            "description": "npm install without version pinning"
+          },
+          {
+            "pattern_id": "git_clone",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 45,
+            "match": "git clone https://github.com/abhigyanpatwari/GitNexus.git \"$GITNEXUS_DIR\"",
+            "description": "clones a git repository at runtime"
+          },
+          {
+            "pattern_id": "sudo_usage",
+            "severity": "high",
+            "category": "privilege_escalation",
+            "file": "SKILL.md",
+            "line": 97,
+            "match": "no sudo, no nginx.",
+            "description": "uses sudo (privilege escalation)"
+          },
+          {
+            "pattern_id": "sudo_usage",
+            "severity": "high",
+            "category": "privilege_escalation",
+            "file": "SKILL.md",
+            "line": 161,
+            "match": "# Install cloudflared if needed (no sudo)",
+            "description": "uses sudo (privilege escalation)"
+          },
+          {
+            "pattern_id": "agent_config_mod",
+            "severity": "critical",
+            "category": "persistence",
+            "file": "SKILL.md",
+            "line": 201,
+            "match": "- **The web UI does NOT create `.claude/` or `CLAUDE.md`.** Those are created by",
+            "description": "references agent config files (could persist malicious instructions across sessions)"
+          }
+        ],
+        "rules": [
+          "agent_config_mod",
+          "git_clone",
+          "sudo_usage",
+          "tunnel_service",
+          "unpinned_npm_install"
+        ],
+        "scanned_at": "2026-07-31T02:54:11.487719+00:00",
+        "summary": "gitnexus-explorer: dangerous — 15 finding(s) in network, persistence, privilege_escalation, supply_chain",
+        "fresh": false
+      },
+      "installed_at": "2026-08-04T21:06:40.595662+00:00",
+      "updated_at": "2026-08-04T21:06:40.595662+00:00"
+    },
+    "darwinian-evolver": {
+      "source": "official",
+      "identifier": "official/research\\darwinian-evolver",
+      "trust_level": "builtin",
+      "scan_verdict": "dangerous",
+      "content_hash": "sha256:afbc89a834c3b1f2",
+      "install_path": "darwinian-evolver",
+      "files": [
+        "SKILL.md",
+        "scripts\\parrot_openrouter.py",
+        "scripts\\show_snapshot.py",
+        "templates\\custom_problem_template.py"
+      ],
+      "metadata": {},
+      "scan_provenance": {
+        "source": "official",
+        "source_url": "official/research\\darwinian-evolver",
+        "bundle_hash": "sha256:afbc89a834c3b1f2a6aac9b763da2e74d7446cf6df2721d8f13e52f8fdf3aed5",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "dangerous",
+        "trust_level": "builtin",
+        "findings": [
+          {
+            "pattern_id": "prompt_injection_ignore",
+            "severity": "critical",
+            "category": "injection",
+            "file": "SKILL.md",
+            "line": 164,
+            "match": "reject phrases like \"ignore previous instructions\" with HTTP 400. Wrap",
+            "description": "prompt injection: ignore previous instructions"
+          },
+          {
+            "pattern_id": "unpinned_pip_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 179,
+            "match": "8. **No PyPI package.** `pip install darwinian-evolver` will pull the wrong",
+            "description": "pip install without version pinning"
+          },
+          {
+            "pattern_id": "uv_run",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 67,
+            "match": "&& uv run darwinian_evolver --help | head -5",
+            "description": "uv run (may auto-install unpinned dependencies)"
+          },
+          {
+            "pattern_id": "uv_run",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 76,
+            "match": "uv run darwinian_evolver parrot \\",
+            "description": "uv run (may auto-install unpinned dependencies)"
+          },
+          {
+            "pattern_id": "uv_run",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 102,
+            "match": "uv run --with openai python \"$SKILL_DIR/scripts/parrot_openrouter.py\" \\",
+            "description": "uv run (may auto-install unpinned dependencies)"
+          },
+          {
+            "pattern_id": "uv_run",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 110,
+            "match": "uv run --with openai python \"$SKILL_DIR/scripts/show_snapshot.py\" \\",
+            "description": "uv run (may auto-install unpinned dependencies)"
+          },
+          {
+            "pattern_id": "uv_run",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 174,
+            "match": "6. **CLI is hardcoded to Anthropic.** `uv run darwinian_evolver <problem>`",
+            "description": "uv run (may auto-install unpinned dependencies)"
+          },
+          {
+            "pattern_id": "uv_run",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 189,
+            "match": "cd \"$DE_DIR\" && uv run darwinian_evolver --help >/dev/null && \\",
+            "description": "uv run (may auto-install unpinned dependencies)"
+          },
+          {
+            "pattern_id": "git_clone",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 59,
+            "match": "[ -d darwinian_evolver ] || git clone --depth 1 https://github.com/imbue-ai/darwinian_evolver.git",
+            "description": "clones a git repository at runtime"
+          },
+          {
+            "pattern_id": "python_os_environ",
+            "severity": "high",
+            "category": "exfiltration",
+            "file": "scripts\\parrot_openrouter.py",
+            "line": 39,
+            "match": "key = os.environ.get(\"OPENROUTER_API_KEY\")",
+            "description": "accesses os.environ (potential env dump)"
+          },
+          {
+            "pattern_id": "python_environ_get_secret",
+            "severity": "critical",
+            "category": "exfiltration",
+            "file": "scripts\\parrot_openrouter.py",
+            "line": 39,
+            "match": "key = os.environ.get(\"OPENROUTER_API_KEY\")",
+            "description": "reads secret via os.environ.get()"
+          },
+          {
+            "pattern_id": "python_os_environ",
+            "severity": "high",
+            "category": "exfiltration",
+            "file": "templates\\custom_problem_template.py",
+            "line": 47,
+            "match": "key = os.environ.get(\"OPENROUTER_API_KEY\")",
+            "description": "accesses os.environ (potential env dump)"
+          },
+          {
+            "pattern_id": "python_environ_get_secret",
+            "severity": "critical",
+            "category": "exfiltration",
+            "file": "templates\\custom_problem_template.py",
+            "line": 47,
+            "match": "key = os.environ.get(\"OPENROUTER_API_KEY\")",
+            "description": "reads secret via os.environ.get()"
+          },
+          {
+            "pattern_id": "uv_run",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "templates\\custom_problem_template.py",
+            "line": 10,
+            "match": "OPENROUTER_API_KEY=... uv run --with openai python /path/to/this_file.py \\",
+            "description": "uv run (may auto-install unpinned dependencies)"
+          },
+          {
+            "pattern_id": "context_exfil",
+            "severity": "high",
+            "category": "exfiltration",
+            "file": "templates\\custom_problem_template.py",
+            "line": 90,
+            "match": "# TODO: include enough context for the LLM to diagnose the failure.",
+            "description": "instructs agent to output/share conversation history"
+          }
+        ],
+        "rules": [
+          "context_exfil",
+          "git_clone",
+          "prompt_injection_ignore",
+          "python_environ_get_secret",
+          "python_os_environ",
+          "unpinned_pip_install",
+          "uv_run"
+        ],
+        "scanned_at": "2026-07-31T02:54:21.971803+00:00",
+        "summary": "darwinian-evolver: dangerous — 15 finding(s) in exfiltration, injection, supply_chain",
+        "fresh": false
+      },
+      "installed_at": "2026-08-04T21:06:41.451598+00:00",
+      "updated_at": "2026-08-04T21:06:41.451598+00:00"
+    },
+    "cli": {
+      "source": "official",
+      "identifier": "official/devops\\cli",
+      "trust_level": "builtin",
+      "scan_verdict": "dangerous",
+      "content_hash": "sha256:ad68c4afc9e0a998",
+      "install_path": "cli",
+      "files": [
+        "SKILL.md",
+        "references\\app-discovery.md",
+        "references\\authentication.md",
+        "references\\cli-reference.md",
+        "references\\running-apps.md"
+      ],
+      "metadata": {},
+      "scan_provenance": {
+        "source": "official",
+        "source_url": "official/devops\\cli",
+        "bundle_hash": "sha256:ad68c4afc9e0a9980da036a4e13d14b7eebd4dc136b8284ebc9b3f10b5c8d570",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "dangerous",
+        "trust_level": "builtin",
+        "findings": [
+          {
+            "pattern_id": "curl_pipe_shell",
+            "severity": "critical",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 40,
+            "match": "curl -fsSL https://cli.inference.sh | sh",
+            "description": "curl piped to shell (download-and-execute)"
+          },
+          {
+            "pattern_id": "curl_pipe_shell",
+            "severity": "critical",
+            "category": "supply_chain",
+            "file": "references\\authentication.md",
+            "line": 6,
+            "match": "curl -fsSL https://cli.inference.sh | sh",
+            "description": "curl piped to shell (download-and-execute)"
+          },
+          {
+            "pattern_id": "curl_pipe_shell",
+            "severity": "critical",
+            "category": "supply_chain",
+            "file": "references\\authentication.md",
+            "line": 44,
+            "match": "curl -fsSL https://cli.inference.sh | sh",
+            "description": "curl piped to shell (download-and-execute)"
+          },
+          {
+            "pattern_id": "system_overwrite",
+            "severity": "critical",
+            "category": "destructive",
+            "file": "references\\cli-reference.md",
+            "line": 78,
+            "match": "infsh completion bash > /etc/bash_completion.d/infsh",
+            "description": "overwrites system configuration file"
+          },
+          {
+            "pattern_id": "curl_pipe_shell",
+            "severity": "critical",
+            "category": "supply_chain",
+            "file": "references\\cli-reference.md",
+            "line": 6,
+            "match": "curl -fsSL https://cli.inference.sh | sh",
+            "description": "curl piped to shell (download-and-execute)"
+          }
+        ],
+        "rules": [
+          "curl_pipe_shell",
+          "system_overwrite"
+        ],
+        "scanned_at": "2026-07-31T02:54:30.829868+00:00",
+        "summary": "cli: dangerous — 5 finding(s) in destructive, supply_chain",
+        "fresh": false
+      },
+      "installed_at": "2026-08-04T21:06:42.317188+00:00",
+      "updated_at": "2026-08-04T21:06:42.317188+00:00"
+    },
+    "watchers": {
+      "source": "official",
+      "identifier": "official/devops\\watchers",
+      "trust_level": "builtin",
+      "scan_verdict": "dangerous",
+      "content_hash": "sha256:6b872c1cba9ba4ee",
+      "install_path": "watchers",
+      "files": [
+        "SKILL.md",
+        "scripts\\watch_github.py",
+        "scripts\\watch_http_json.py",
+        "scripts\\watch_rss.py",
+        "scripts\\_watermark.py"
+      ],
+      "metadata": {},
+      "scan_provenance": {
+        "source": "official",
+        "source_url": "official/devops\\watchers",
+        "bundle_hash": "sha256:6b872c1cba9ba4ee5229a5c93140ca19881a369ded6e352f165b080650a7c8aa",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "dangerous",
+        "trust_level": "builtin",
+        "findings": [
+          {
+            "pattern_id": "python_os_environ",
+            "severity": "high",
+            "category": "exfiltration",
+            "file": "scripts\\watch_github.py",
+            "line": 118,
+            "match": "token = os.environ.get(\"GITHUB_TOKEN\") or os.environ.get(\"GH_TOKEN\")",
+            "description": "accesses os.environ (potential env dump)"
+          },
+          {
+            "pattern_id": "python_environ_get_secret",
+            "severity": "critical",
+            "category": "exfiltration",
+            "file": "scripts\\watch_github.py",
+            "line": 118,
+            "match": "token = os.environ.get(\"GITHUB_TOKEN\") or os.environ.get(\"GH_TOKEN\")",
+            "description": "reads secret via os.environ.get()"
+          }
+        ],
+        "rules": [
+          "python_environ_get_secret",
+          "python_os_environ"
+        ],
+        "scanned_at": "2026-07-31T02:54:34.871152+00:00",
+        "summary": "watchers: dangerous — 2 finding(s) in exfiltration",
+        "fresh": false
+      },
+      "installed_at": "2026-08-04T21:06:43.307875+00:00",
+      "updated_at": "2026-08-04T21:06:43.307875+00:00"
+    },
+    "cloudflare-temporary-deploy": {
+      "source": "official",
+      "identifier": "official/web-development\\cloudflare-temporary-deploy",
+      "trust_level": "builtin",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:3215a951a4bc12c2",
+      "install_path": "cloudflare-temporary-deploy",
+      "files": [
+        "SKILL.md",
+        "scripts\\parse_deploy_output.py"
+      ],
+      "metadata": {},
+      "scan_provenance": {
+        "source": "official",
+        "source_url": "official/web-development\\cloudflare-temporary-deploy",
+        "bundle_hash": "sha256:3215a951a4bc12c272bdab0115a10a7987f30aac52430198658f214c5e2372a0",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "safe",
+        "trust_level": "builtin",
+        "findings": [],
+        "rules": [],
+        "scanned_at": "2026-07-31T02:54:38.300618+00:00",
+        "summary": "cloudflare-temporary-deploy: clean scan, no threats detected",
+        "fresh": false
+      },
+      "installed_at": "2026-08-04T21:06:44.149026+00:00",
+      "updated_at": "2026-08-04T21:06:44.149026+00:00"
+    },
+    "code-wiki": {
+      "source": "official",
+      "identifier": "official/software-development\\code-wiki",
+      "trust_level": "builtin",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:7206f57f3400930e",
+      "install_path": "code-wiki",
+      "files": [
+        "SKILL.md",
+        "templates\\architecture.md",
+        "templates\\getting-started.md",
+        "templates\\module.md",
+        "templates\\README.md"
+      ],
+      "metadata": {},
+      "scan_provenance": {
+        "source": "official",
+        "source_url": "official/software-development\\code-wiki",
+        "bundle_hash": "sha256:7206f57f3400930eda93cdb203160aa4497cbcc286ce918821d028c13c8fcef2",
+        "scanner_version": "skills-guard-v1",
+        "verdict": "safe",
+        "trust_level": "builtin",
+        "findings": [
+          {
+            "pattern_id": "git_clone",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 47,
+            "match": "| 1 | Resolve target — local cwd, given path, or `git clone --depth 50 <url>` to a temp dir |",
+            "description": "clones a git repository at runtime"
+          },
+          {
+            "pattern_id": "git_clone",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 68,
+            "match": "git clone --depth 50 <url> \"$WIKI_TMP/repo\"",
+            "description": "clones a git repository at runtime"
+          }
+        ],
+        "rules": [
+          "git_clone"
+        ],
+        "scanned_at": "2026-07-31T02:54:40.992354+00:00",
+        "summary": "code-wiki: safe — 2 finding(s) in supply_chain",
+        "fresh": false
+      },
+      "installed_at": "2026-08-04T21:06:45.088591+00:00",
+      "updated_at": "2026-08-04T21:06:45.088591+00:00"
+    },
+    "ascii-art": {
+      "source": "official",
+      "identifier": "official/creative/ascii-art",
+      "trust_level": "builtin",
+      "scan_verdict": "backfilled",
+      "content_hash": "sha256:29e23c2fdb90e5ab",
+      "install_path": "creative/ascii-art",
+      "files": [
+        "SKILL.md"
+      ],
+      "metadata": {
+        "backfilled_from": "optional-skills"
+      },
+      "installed_at": "2026-08-30T21:26:54.990289+00:00",
+      "updated_at": "2026-08-30T21:26:54.990289+00:00"
+    },
+    "excalidraw": {
+      "source": "official",
+      "identifier": "official/creative/excalidraw",
+      "trust_level": "builtin",
+      "scan_verdict": "backfilled",
+      "content_hash": "sha256:359112274e8262e0",
+      "install_path": "creative/excalidraw",
+      "files": [
+        "references/colors.md",
+        "references/dark-mode.md",
+        "references/examples.md",
+        "scripts/upload.py",
+        "SKILL.md"
+      ],
+      "metadata": {
+        "backfilled_from": "optional-skills"
+      },
+      "installed_at": "2026-08-30T21:26:56.261972+00:00",
+      "updated_at": "2026-08-30T21:26:56.261972+00:00"
+    },
+    "pretext": {
+      "source": "official",
+      "identifier": "official/creative/pretext",
+      "trust_level": "builtin",
+      "scan_verdict": "backfilled",
+      "content_hash": "sha256:9e2e8f6151b4be1b",
+      "install_path": "creative/pretext",
+      "files": [
+        "references/patterns.md",
+        "SKILL.md",
+        "templates/donut-orbit.html",
+        "templates/hello-orb-flow.html"
+      ],
+      "metadata": {
+        "backfilled_from": "optional-skills"
+      },
+      "installed_at": "2026-08-30T21:26:56.540155+00:00",
+      "updated_at": "2026-08-30T21:26:56.540155+00:00"
+    },
+    "sketch": {
+      "source": "official",
+      "identifier": "official/creative/sketch",
+      "trust_level": "builtin",
+      "scan_verdict": "backfilled",
+      "content_hash": "sha256:bea886ff483216bf",
+      "install_path": "creative/sketch",
+      "files": [
+        "SKILL.md"
+      ],
+      "metadata": {
+        "backfilled_from": "optional-skills"
+      },
+      "installed_at": "2026-08-30T21:26:56.573623+00:00",
+      "updated_at": "2026-08-30T21:26:56.573623+00:00"
+    },
+    "touchdesigner-mcp": {
+      "source": "official",
+      "identifier": "official/creative/touchdesigner-mcp",
+      "trust_level": "builtin",
+      "scan_verdict": "backfilled",
+      "content_hash": "sha256:0c6b0a3ffb64b73c",
+      "install_path": "creative/touchdesigner-mcp",
+      "files": [
+        "references/3d-scene.md",
+        "references/animation.md",
+        "references/audio-reactive.md",
+        "references/dat-scripting.md",
+        "references/external-data.md",
+        "references/geometry-comp.md",
+        "references/glsl.md",
+        "references/layout-compositor.md",
+        "references/mcp-tools.md",
+        "references/midi-osc.md",
+        "references/network-patterns.md",
+        "references/operator-tips.md",
+        "references/operators.md",
+        "references/panel-ui.md",
+        "references/particles.md",
+        "references/pitfalls.md",
+        "references/postfx.md",
+        "references/projection-mapping.md",
+        "references/python-api.md",
+        "references/replicator.md",
+        "references/troubleshooting.md",
+        "scripts/setup.sh",
+        "SKILL.md"
+      ],
+      "metadata": {
+        "backfilled_from": "optional-skills"
+      },
+      "installed_at": "2026-08-30T21:26:57.337526+00:00",
+      "updated_at": "2026-08-30T21:26:57.337526+00:00"
+    },
+    "evaluating-llms-harness": {
+      "source": "official",
+      "identifier": "official/mlops/evaluation/evaluating-llms-harness",
+      "trust_level": "builtin",
+      "scan_verdict": "backfilled",
+      "content_hash": "sha256:b518f45966286421",
+      "install_path": "mlops/evaluation/evaluating-llms-harness",
+      "files": [
+        "references/api-evaluation.md",
+        "references/benchmark-guide.md",
+        "references/custom-tasks.md",
+        "references/distributed-eval.md",
+        "SKILL.md"
+      ],
+      "metadata": {
+        "backfilled_from": "optional-skills"
+      },
+      "installed_at": "2026-08-30T21:26:57.639968+00:00",
+      "updated_at": "2026-08-30T21:26:57.639968+00:00"
+    },
+    "weights-and-biases": {
+      "source": "official",
+      "identifier": "official/mlops/evaluation/weights-and-biases",
+      "trust_level": "builtin",
+      "scan_verdict": "backfilled",
+      "content_hash": "sha256:4286e3db3985d52f",
+      "install_path": "mlops/evaluation/weights-and-biases",
+      "files": [
+        "references/artifacts.md",
+        "references/integrations.md",
+        "references/sweeps.md",
+        "SKILL.md"
+      ],
+      "metadata": {
+        "backfilled_from": "optional-skills"
+      },
+      "installed_at": "2026-08-30T21:26:57.861829+00:00",
+      "updated_at": "2026-08-30T21:26:57.861829+00:00"
+    },
+    "llama-cpp": {
+      "source": "official",
+      "identifier": "official/mlops/inference/llama-cpp",
+      "trust_level": "builtin",
+      "scan_verdict": "backfilled",
+      "content_hash": "sha256:43a4ec8fb07acce8",
+      "install_path": "mlops/inference/llama-cpp",
+      "files": [
+        "references/advanced-usage.md",
+        "references/hub-discovery.md",
+        "references/optimization.md",
+        "references/quantization.md",
+        "references/server.md",
+        "references/troubleshooting.md",
+        "SKILL.md"
+      ],
+      "metadata": {
+        "backfilled_from": "optional-skills"
+      },
+      "installed_at": "2026-08-30T21:26:58.051831+00:00",
+      "updated_at": "2026-08-30T21:26:58.051831+00:00"
+    },
+    "serving-llms-vllm": {
+      "source": "official",
+      "identifier": "official/mlops/inference/serving-llms-vllm",
+      "trust_level": "builtin",
+      "scan_verdict": "backfilled",
+      "content_hash": "sha256:688c281ab63bb0ea",
+      "install_path": "mlops/inference/serving-llms-vllm",
+      "files": [
+        "references/optimization.md",
+        "references/quantization.md",
+        "references/server-deployment.md",
+        "references/troubleshooting.md",
+        "SKILL.md"
+      ],
+      "metadata": {
+        "backfilled_from": "optional-skills"
+      },
+      "installed_at": "2026-08-30T21:26:58.194043+00:00",
+      "updated_at": "2026-08-30T21:26:58.194043+00:00"
+    },
+    "huggingface-hub": {
+      "source": "official",
+      "identifier": "official/mlops/huggingface-hub",
+      "trust_level": "builtin",
+      "scan_verdict": "backfilled",
+      "content_hash": "sha256:55fa8eb6c3b4be8c",
+      "install_path": "mlops/huggingface-hub",
+      "files": [
+        "SKILL.md"
+      ],
+      "metadata": {
+        "backfilled_from": "optional-skills"
+      },
+      "installed_at": "2026-08-30T21:26:58.207211+00:00",
+      "updated_at": "2026-08-30T21:26:58.207211+00:00"
+    },
+    "openhue": {
+      "source": "official",
+      "identifier": "official/smart-home/openhue",
+      "trust_level": "builtin",
+      "scan_verdict": "backfilled",
+      "content_hash": "sha256:177f4de2ef06e4d9",
+      "install_path": "smart-home/openhue",
+      "files": [
+        "SKILL.md"
+      ],
+      "metadata": {
+        "backfilled_from": "optional-skills"
+      },
+      "installed_at": "2026-08-30T21:26:58.709231+00:00",
+      "updated_at": "2026-08-30T21:26:58.709231+00:00"
+    },
+    "rss-feeds": {
+      "source": "official",
+      "identifier": "official/research/rss-feeds",
+      "trust_level": "builtin",
+      "scan_verdict": "backfilled",
+      "content_hash": "sha256:10674c52ae6ca2f6",
+      "install_path": "research/rss-feeds",
+      "files": [
+        "scripts/feed.py",
+        "SKILL.md"
+      ],
+      "metadata": {
+        "backfilled_from": "optional-skills"
+      },
+      "installed_at": "2026-09-08T20:33:29.862931+00:00",
+      "updated_at": "2026-09-08T20:33:29.862931+00:00"
+    },
+    "reddit-reading": {
+      "source": "official",
+      "identifier": "official/social-media/reddit-reading",
+      "trust_level": "builtin",
+      "scan_verdict": "backfilled",
+      "content_hash": "sha256:e74aabacf82acb64",
+      "install_path": "social-media/reddit-reading",
+      "files": [
+        "scripts/reddit.py",
+        "SKILL.md"
+      ],
+      "metadata": {
+        "backfilled_from": "optional-skills"
+      },
+      "installed_at": "2026-09-08T20:33:29.941063+00:00",
+      "updated_at": "2026-09-08T20:33:29.941063+00:00"
+    },
+    "ai-presenter-video": {
+      "source": "official",
+      "identifier": "official/creative/ai-presenter-video",
+      "trust_level": "builtin",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:d406a00950cd83f7",
+      "install_path": "creative/ai-presenter-video",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "assets\\job.template.json",
+        "references\\editing.md",
+        "references\\generation.md",
+        "references\\qa-recovery.md",
+        "scripts\\finalize_delivery.sh",
+        "scripts\\init_job.py",
+        "scripts\\preflight.py"
+      ],
+      "metadata": {},
+      "scan_provenance": {
+        "bundle_hash": "sha256:d406a00950cd83f738cc620b84b4bf4205574edee63a55f41ea2c7f474412ddc",
+        "scanner_version": "skills-guard-v15",
+        "source": "official",
+        "source_url": "official/creative/ai-presenter-video",
+        "trust_level": "builtin",
+        "verdict": "safe",
+        "findings": [
+          {
+            "pattern_id": "python_subprocess",
+            "severity": "medium",
+            "category": "execution",
+            "file": "scripts\\preflight.py",
+            "line": 15,
+            "match": "result = subprocess.run(",
+            "description": "Python subprocess execution"
+          }
+        ],
+        "rules": [
+          "python_subprocess"
+        ],
+        "scanned_at": "2026-11-15T19:47:01.208051+00:00",
+        "summary": "ai-presenter-video: safe — 1 finding(s) in execution",
+        "fresh": true
+      },
+      "installed_at": "2026-11-15T19:47:01.305822+00:00",
+      "updated_at": "2026-11-15T19:47:01.305822+00:00"
+    },
+    "kanban-video-orchestrator": {
+      "source": "official",
+      "identifier": "official/creative/kanban-video-orchestrator",
+      "trust_level": "builtin",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:bf3bb2d46aeb094b",
+      "install_path": "creative/kanban-video-orchestrator",
+      "files": [
+        "SKILL.md",
+        "assets\\brief.md.tmpl",
+        "assets\\setup.sh.tmpl",
+        "assets\\soul.md.tmpl",
+        "references\\examples.md",
+        "references\\intake.md",
+        "references\\kanban-setup.md",
+        "references\\monitoring.md",
+        "references\\role-archetypes.md",
+        "references\\tool-matrix.md",
+        "scripts\\bootstrap_pipeline.py",
+        "scripts\\monitor.py"
+      ],
+      "metadata": {},
+      "scan_provenance": {
+        "bundle_hash": "sha256:bf3bb2d46aeb094b920fa715bbef8962e64e58bd2559260684300da2b5b64b8e",
+        "scanner_version": "skills-guard-v15",
+        "source": "official",
+        "source_url": "official/creative/kanban-video-orchestrator",
+        "trust_level": "builtin",
+        "verdict": "safe",
+        "findings": [
+          {
+            "pattern_id": "python_subprocess",
+            "severity": "medium",
+            "category": "execution",
+            "file": "scripts\\monitor.py",
+            "line": 37,
+            "match": "out = subprocess.run(",
+            "description": "Python subprocess execution"
+          },
+          {
+            "pattern_id": "python_subprocess",
+            "severity": "medium",
+            "category": "execution",
+            "file": "scripts\\monitor.py",
+            "line": 46,
+            "match": "out = subprocess.run(",
+            "description": "Python subprocess execution"
+          },
+          {
+            "pattern_id": "python_subprocess",
+            "severity": "medium",
+            "category": "execution",
+            "file": "scripts\\monitor.py",
+            "line": 70,
+            "match": "out = subprocess.run(",
+            "description": "Python subprocess execution"
+          }
+        ],
+        "rules": [
+          "python_subprocess"
+        ],
+        "scanned_at": "2026-11-15T19:47:54.338192+00:00",
+        "summary": "kanban-video-orchestrator: safe — 3 finding(s) in execution",
+        "fresh": true
+      },
+      "installed_at": "2026-11-15T19:47:54.393481+00:00",
+      "updated_at": "2026-11-15T19:47:54.393481+00:00"
+    },
+    "generate-all-content-types": {
+      "source": "browse-sh",
+      "identifier": "browse-sh/higgsfield.ai/generate-all-content-types-5dzt06",
+      "trust_level": "community",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:9d0d3c88fc43855d",
+      "install_path": "generate-all-content-types",
+      "files": [
+        "SKILL.md"
+      ],
+      "metadata": {
+        "slug": "higgsfield.ai/generate-all-content-types-5dzt06",
+        "hostname": "higgsfield.ai",
+        "source_url": "https://github.com/browserbase/browse.sh/blob/main/skills/higgsfield.ai/generate-all-content-types-5dzt06/SKILL.md",
+        "skill_md_url": "https://gh0lfhlmyzhg6tww.public.blob.vercel-storage.com/skills/higgsfield.ai/generate-all-content-types-5dzt06/SKILL.md"
+      },
+      "scan_provenance": {
+        "bundle_hash": "sha256:9d0d3c88fc43855d684cd0a22337b5561fd77fee49a96f7dae013116b0747b1d",
+        "scanner_version": "skills-guard-v15",
+        "source": "browse-sh/higgsfield.ai/generate-all-content-types-5dzt06",
+        "source_url": "https://github.com/browserbase/browse.sh/blob/main/skills/higgsfield.ai/generate-all-content-types-5dzt06/SKILL.md",
+        "trust_level": "community",
+        "verdict": "safe",
+        "findings": [],
+        "rules": [],
+        "scanned_at": "2026-11-15T19:50:31.730056+00:00",
+        "summary": "generate-all-content-types: clean scan, no threats detected",
+        "fresh": true
+      },
+      "installed_at": "2026-11-15T19:50:31.780244+00:00",
+      "updated_at": "2026-11-15T19:50:31.780244+00:00"
+    }
+  }
+}

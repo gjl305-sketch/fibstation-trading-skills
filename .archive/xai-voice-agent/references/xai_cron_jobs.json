@@ -1,0 +1,7 @@
+{
+  "default": "*/5 4-20 * * 1-5",
+  "hermes-trading": "*/5 4-20 * * 1-5",
+  "moomoo": "*/5 4-20 * * 1-5",
+  "tradier": "*/5 4-20 * * 1-5",
+  "crypto_weekend_default": "*/15 * * * 6,0"
+}
