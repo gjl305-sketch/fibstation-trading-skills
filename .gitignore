@@ -1,0 +1,13 @@
+# Local Hermes runtime state and curator backups
+/.curator_backups/
+/.curator_ledger.jsonl
+/.curator_state
+/.curator_suppressed
+/.hub/index-cache/
+/.hub/scan-cache/
+/.hub/audit.log
+/.hub/install.lock
+/.hub/lock.json.lock
+/.locks/
+/.usage.json
+/.usage.json.lock
